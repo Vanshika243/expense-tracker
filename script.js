@@ -261,7 +261,6 @@ function deleteExpense(id) {
         }
     );
 
-
     // Save updated array
     saveExpenses();
 
